@@ -1,8 +1,10 @@
 {
+  // Debe coincidir EXACTAMENTE con el nombre del Worker en Cloudflare
   "name": "vitrina-studio",
-  "compatibility_date": "2026-12-09",
+  "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./public",
+    // Muestra tu 404.html cuando alguien entra a una página que no existe
     "not_found_handling": "404-page"
   }
 }
