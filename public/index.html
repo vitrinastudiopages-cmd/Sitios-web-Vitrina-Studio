@@ -3,196 +3,515 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Vitrina Studio | Diseño web para cafeterías y restaurantes en Colombia</title>
-  <meta name="description" content="Sitios web rápidos para cafeterías y restaurantes: menú en línea, pedidos y reservas por WhatsApp y SEO básico. Paquetes desde 1.290.000 COP.">
-  <meta name="theme-color" content="#2b1d16">
+  <title>Vitrina Studio | Páginas web para cafeterías y restaurantes en Colombia</title>
+  <meta name="description" content="Se hacen páginas web para cafeterías y restaurantes en Colombia: menú en línea, pedidos por WhatsApp y Google. Paquetes desde $1.290.000 COP + IVA, con hosting sin costo.">
+  <meta name="theme-color" content="#2148a8">
+  <link rel="canonical" href="https://vitrina-studio.vitrinastudio-pages.workers.dev/">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/londrina-solid-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
 
   <!-- Vista previa al compartir en WhatsApp, Instagram o Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_CO">
-  <meta property="og:title" content="Vitrina Studio | Diseño web para cafeterías y restaurantes">
-  <meta property="og:description" content="Tu negocio en Google, con menú en línea y pedidos por WhatsApp.">
+  <meta property="og:site_name" content="Vitrina Studio">
+  <meta property="og:url" content="https://vitrina-studio.vitrinastudio-pages.workers.dev/">
+  <meta property="og:title" content="Se hacen páginas web para cafeterías y restaurantes">
+  <meta property="og:description" content="Tu menú en Google y tus pedidos por WhatsApp. Paquetes desde $1.290.000 COP + IVA.">
+  <meta property="og:image" content="https://vitrina-studio.vitrinastudio-pages.workers.dev/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cartel verde limón con el texto Se hacen páginas web, y los precios de los tres paquetes de Vitrina Studio">
+  <meta name="twitter:card" content="summary_large_image">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "Vitrina Studio",
-    "description": "Diseño de sitios web para cafeterías y restaurantes.",
-    "telephone": "+57 317 3535781",
-    "areaServed": "CO",
-    "priceRange": "COP 1.290.000 - 4.290.000"
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://vitrina-studio.vitrinastudio-pages.workers.dev/#estudio",
+        "name": "Vitrina Studio",
+        "url": "https://vitrina-studio.vitrinastudio-pages.workers.dev/",
+        "image": "https://vitrina-studio.vitrinastudio-pages.workers.dev/img/og.png",
+        "logo": "https://vitrina-studio.vitrinastudio-pages.workers.dev/img/favicon.svg",
+        "description": "Diseño de páginas web para cafeterías y restaurantes en Colombia: menú en línea, pedidos y reservas por WhatsApp, SEO básico y Google Analytics.",
+        "telephone": "+57 317 353 5781",
+        "areaServed": { "@type": "Country", "name": "Colombia" },
+        "priceRange": "COP 1.290.000 - 4.290.000 (antes de IVA)",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+57 317 353 5781",
+          "contactType": "sales",
+          "availableLanguage": "es",
+          "url": "https://wa.me/573173535781"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Paquetes de páginas web",
+          "itemListElement": [
+            { "@type": "Offer", "name": "Paquete Esencial", "description": "Sitio de 1 página con menú de hasta 25 productos, botones de WhatsApp, llamada, Instagram y Cómo llegar, y mapa de Google Maps.", "price": "1290000", "priceCurrency": "COP", "priceSpecification": { "@type": "PriceSpecification", "price": "1290000", "priceCurrency": "COP", "valueAddedTaxIncluded": false } },
+            { "@type": "Offer", "name": "Paquete Crecimiento", "description": "Hasta 5 páginas, menú de hasta 60 productos editable, botón Pedir por WhatsApp en cada producto y reservas.", "price": "2490000", "priceCurrency": "COP", "priceSpecification": { "@type": "PriceSpecification", "price": "2490000", "priceCurrency": "COP", "valueAddedTaxIncluded": false } },
+            { "@type": "Offer", "name": "Paquete Premium", "description": "Hasta 8 páginas en español e inglés, menú de hasta 120 productos con filtros y búsqueda, y carrito que arma el pedido completo por WhatsApp.", "price": "4290000", "priceCurrency": "COP", "priceSpecification": { "@type": "PriceSpecification", "price": "4290000", "priceCurrency": "COP", "valueAddedTaxIncluded": false } }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://vitrina-studio.vitrinastudio-pages.workers.dev/#sitio",
+        "url": "https://vitrina-studio.vitrinastudio-pages.workers.dev/",
+        "name": "Vitrina Studio",
+        "inLanguage": "es-CO",
+        "publisher": { "@id": "https://vitrina-studio.vitrinastudio-pages.workers.dev/#estudio" }
+      }
+    ]
   }
   </script>
 </head>
 <body>
-  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></symbol>
+    <symbol id="i-chulo" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M3.5 12.8l5.2 5.4L20.5 5.5"/></symbol>
+    <symbol id="i-flecha" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15m-6-6.5L19.5 12 13 18.5"/></symbol>
+    <symbol id="i-mas" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-menos" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M5 12h14"/></symbol>
+  </svg>
 
-  <header class="header">
-    <div class="wrap header__inner">
-      <a class="logo" href="#inicio" aria-label="Vitrina Studio, ir al inicio">
-        <img src="img/favicon.svg" alt="" width="32" height="32">
-        <span>Vitrina<b>Studio</b></span>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="envoltura cabecera__fila">
+      <a class="marca" href="#inicio" aria-label="Vitrina Studio, ir al inicio">
+        <img src="img/favicon.svg" alt="" width="36" height="36">
+        <span>Vitrina <span class="marca__studio">Studio</span></span>
       </a>
-      <nav class="nav" aria-label="Principal">
-        <a href="#servicios">Servicios</a>
-        <a href="#portafolio">Portafolio</a>
-        <a href="#testimonios">Testimonios</a>
-        <a href="#contacto">Contacto</a>
+      <nav class="menu" aria-label="Principal">
+        <a href="#paquetes">Precios</a>
+        <a href="#demo">Pruébalo</a>
+        <a href="#portafolio">Demos</a>
+        <a href="#preguntas">Preguntas</a>
       </nav>
+      <a class="boton boton--chico" href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20Quiero%20informaci%C3%B3n%20sobre%20sus%20p%C3%A1ginas%20web." target="_blank" rel="noopener">
+        <svg class="icono" aria-hidden="true"><use href="#i-wa"/></svg>
+        <span>WhatsApp</span>
+      </a>
     </div>
   </header>
 
   <main id="contenido">
 
-    <!-- INICIO -->
-    <section id="inicio" class="hero">
-      <div class="wrap hero__grid">
-        <div>
-          <p class="eyebrow">Diseño web para cafeterías y restaurantes</p>
-          <h1>Pon tu menú en la vitrina de Google</h1>
-          <p class="lead">Creamos sitios rápidos y pensados para celular, para que tus clientes te encuentren, vean tu menú y te escriban por WhatsApp en un clic.</p>
-          <div class="actions">
-            <a class="btn btn--wa" href="https://wa.me/573173535781?text=Hola%20Vitrina%20Studio%2C%20quiero%20una%20p%C3%A1gina%20web%20para%20mi%20negocio" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
-            <a class="btn btn--ghost" href="#servicios">Ver paquetes</a>
+    <!-- PORTADA: el cartel -->
+    <section id="inicio" class="portada" aria-labelledby="t-portada">
+      <div class="envoltura">
+        <div class="pliego pliego--lima portada__pliego" data-pegar>
+          <div class="portada__texto">
+            <h1 id="t-portada" class="rotulo rotulo--grande">Se hacen <span class="subrayado">páginas web</span></h1>
+            <p class="portada__para">para cafeterías y restaurantes en Colombia</p>
+            <p class="portada__lead">Tu menú en Google y tus pedidos por WhatsApp. Sitios rápidos, hechos para el celular de tus clientes.</p>
+            <div class="acciones">
+              <a class="boton" id="cta-portada" href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20Quiero%20cotizar%20una%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener">
+                <svg class="icono" aria-hidden="true"><use href="#i-wa"/></svg>
+                Cotizar por WhatsApp
+              </a>
+              <a class="enlace t-learn" href="#paquetes">Qué incluye cada paquete<span class="t-learn-chevron" aria-hidden="true"><svg viewBox="0 0 16 16"><path class="t-learn-arm t-learn-arm-top" d="M6 4L10 8"/><path class="t-learn-arm t-learn-arm-bot" d="M10 8L6 12"/></svg></span></a>
+            </div>
           </div>
-          <ul class="checks">
-            <li>Hosting sin costo con SSL</li>
-            <li>SEO básico y Google Analytics</li>
-            <li>Entrega desde 5 días hábiles</li>
+
+          <div class="portada__precios">
+            <p class="portada__precios-titulo" id="t-lista">Precios</p>
+            <ul class="lista-precios" aria-labelledby="t-lista">
+              <li>
+                <a href="#esencial">
+                  <span class="lp__nombre">Esencial</span>
+                  <span class="lp__puntos" aria-hidden="true"></span>
+                  <span class="lp__precio">$1.290.000</span>
+                </a>
+              </li>
+              <li class="lp--destacado">
+                <a href="#crecimiento">
+                  <span class="lp__nombre">Crecimiento <span class="etiqueta">Recomendado</span></span>
+                  <span class="lp__puntos" aria-hidden="true"></span>
+                  <span class="lp__precio">$2.490.000</span>
+                </a>
+              </li>
+              <li>
+                <a href="#premium">
+                  <span class="lp__nombre">Premium</span>
+                  <span class="lp__puntos" aria-hidden="true"></span>
+                  <span class="lp__precio">$4.290.000</span>
+                </a>
+              </li>
+            </ul>
+            <p class="lp__nota">Pesos colombianos, antes de IVA.</p>
+          </div>
+
+          <ul class="portada__datos">
+            <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Hosting sin costo con SSL</li>
+            <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>SEO básico y Google Analytics</li>
+            <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Pensado para el celular</li>
+          </ul>
+
+          <p class="estrella estrella--portada">
+            <span class="estrella__fondo">
+              <span class="estrella__chico">Entrega</span>
+              <span class="estrella__grande">desde 5 días</span>
+              <span class="estrella__chico">hábiles</span>
+            </span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEMO: así te piden tus clientes -->
+    <section id="demo" class="seccion" aria-labelledby="t-demo">
+      <div class="envoltura">
+        <div class="pliego pliego--fucsia demo" data-pegar>
+          <div class="demo__intro">
+            <h2 id="t-demo" class="rotulo">Así te piden tus clientes</h2>
+            <p>Toca los platos de este menú de prueba. El pedido se arma solo, con cantidades y total, y así le llega al restaurante por WhatsApp.</p>
+            <p class="demo__aviso">Demostración con precios de ejemplo. Fogón Criollo no es un cliente real.</p>
+          </div>
+
+          <div class="menu-demo hoja-bond" data-demo>
+            <p class="menu-demo__titulo">Menú · Fogón Criollo <span class="sello sello--linea">Demo</span></p>
+            <ul class="platos">
+              <li class="plato" data-plato="Bandeja paisa" data-precio="32000" data-cantidad="1">
+                <span class="plato__nombre"><span>Bandeja paisa</span></span>
+                <span class="plato__precio">$32.000</span>
+                <span class="contador">
+                  <button type="button" class="contador__btn contador__btn--menos" data-paso="-1" aria-label="Quitar una bandeja paisa"><svg class="icono" aria-hidden="true"><use href="#i-menos"/></svg></button>
+                  <span class="contador__n" aria-hidden="true">1</span>
+                  <button type="button" class="contador__btn" data-paso="1" aria-label="Agregar una bandeja paisa"><svg class="icono" aria-hidden="true"><use href="#i-mas"/></svg></button>
+                </span>
+              </li>
+              <li class="plato" data-plato="Ajiaco santafereño" data-precio="28000" data-cantidad="0">
+                <span class="plato__nombre"><span>Ajiaco santafereño</span></span>
+                <span class="plato__precio">$28.000</span>
+                <span class="contador">
+                  <button type="button" class="contador__btn contador__btn--menos" data-paso="-1" aria-label="Quitar un ajiaco santafereño"><svg class="icono" aria-hidden="true"><use href="#i-menos"/></svg></button>
+                  <span class="contador__n" aria-hidden="true">0</span>
+                  <button type="button" class="contador__btn" data-paso="1" aria-label="Agregar un ajiaco santafereño"><svg class="icono" aria-hidden="true"><use href="#i-mas"/></svg></button>
+                </span>
+              </li>
+              <li class="plato" data-plato="Sancocho de gallina" data-precio="26000" data-cantidad="0">
+                <span class="plato__nombre"><span>Sancocho de gallina</span></span>
+                <span class="plato__precio">$26.000</span>
+                <span class="contador">
+                  <button type="button" class="contador__btn contador__btn--menos" data-paso="-1" aria-label="Quitar un sancocho de gallina"><svg class="icono" aria-hidden="true"><use href="#i-menos"/></svg></button>
+                  <span class="contador__n" aria-hidden="true">0</span>
+                  <button type="button" class="contador__btn" data-paso="1" aria-label="Agregar un sancocho de gallina"><svg class="icono" aria-hidden="true"><use href="#i-mas"/></svg></button>
+                </span>
+              </li>
+              <li class="plato" data-plato="Arepa de choclo con queso" data-precio="9000" data-cantidad="0">
+                <span class="plato__nombre"><span>Arepa de choclo con queso</span></span>
+                <span class="plato__precio">$9.000</span>
+                <span class="contador">
+                  <button type="button" class="contador__btn contador__btn--menos" data-paso="-1" aria-label="Quitar una arepa de choclo"><svg class="icono" aria-hidden="true"><use href="#i-menos"/></svg></button>
+                  <span class="contador__n" aria-hidden="true">0</span>
+                  <button type="button" class="contador__btn" data-paso="1" aria-label="Agregar una arepa de choclo"><svg class="icono" aria-hidden="true"><use href="#i-mas"/></svg></button>
+                </span>
+              </li>
+              <li class="plato" data-plato="Limonada de coco" data-precio="9500" data-cantidad="1">
+                <span class="plato__nombre"><span>Limonada de coco</span></span>
+                <span class="plato__precio">$9.500</span>
+                <span class="contador">
+                  <button type="button" class="contador__btn contador__btn--menos" data-paso="-1" aria-label="Quitar una limonada de coco"><svg class="icono" aria-hidden="true"><use href="#i-menos"/></svg></button>
+                  <span class="contador__n" aria-hidden="true">1</span>
+                  <button type="button" class="contador__btn" data-paso="1" aria-label="Agregar una limonada de coco"><svg class="icono" aria-hidden="true"><use href="#i-mas"/></svg></button>
+                </span>
+              </li>
+              <li class="plato" data-plato="Jugo de lulo" data-precio="6000" data-cantidad="0">
+                <span class="plato__nombre"><span>Jugo de lulo</span></span>
+                <span class="plato__precio">$6.000</span>
+                <span class="contador">
+                  <button type="button" class="contador__btn contador__btn--menos" data-paso="-1" aria-label="Quitar un jugo de lulo"><svg class="icono" aria-hidden="true"><use href="#i-menos"/></svg></button>
+                  <span class="contador__n" aria-hidden="true">0</span>
+                  <button type="button" class="contador__btn" data-paso="1" aria-label="Agregar un jugo de lulo"><svg class="icono" aria-hidden="true"><use href="#i-mas"/></svg></button>
+                </span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="chat hoja-bond" aria-labelledby="t-chat">
+            <div class="chat__barra">
+              <span class="chat__avatar" aria-hidden="true">FC</span>
+              <span class="chat__quien">
+                <span class="chat__nombre" id="t-chat">Fogón Criollo · demo</span>
+                <span class="chat__estado">Así llega el pedido por WhatsApp</span>
+              </span>
+            </div>
+            <div class="chat__fondo">
+              <p class="burbuja" data-mensaje>Hola, Fogón Criollo. Quiero pedir:
+1 × Bandeja paisa · $32.000
+1 × Limonada de coco · $9.500
+Total: $41.500
+¿Me confirman el domicilio, por favor?</p>
+            </div>
+            <p class="visualmente-oculto" aria-live="polite" data-anuncio></p>
+          </div>
+
+          <div class="demo__cierre">
+            <p class="demo__nota">Este carrito viene en el paquete <a href="#premium">Premium</a>. En <a href="#crecimiento">Crecimiento</a>, cada plato trae su botón «Pedir por WhatsApp».</p>
+            <div class="acciones">
+              <a class="boton" href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20Prob%C3%A9%20el%20pedido%20de%20demostraci%C3%B3n%20en%20su%20p%C3%A1gina%20y%20quiero%20algo%20as%C3%AD%20para%20mi%20negocio." target="_blank" rel="noopener">
+                <svg class="icono" aria-hidden="true"><use href="#i-wa"/></svg>
+                Quiero esto en mi negocio
+              </a>
+              <button type="button" class="enlace enlace--boton" data-vaciar>Vaciar el pedido</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAQUETES -->
+    <section id="paquetes" class="seccion seccion--pared" aria-labelledby="t-paquetes">
+      <div class="envoltura">
+        <div class="seccion__cabeza">
+          <h2 id="t-paquetes" class="rotulo rotulo--pared">Precios a la vista</h2>
+          <p>Tres paquetes cerrados, en pesos colombianos y antes de IVA. Todos incluyen hosting sin costo con SSL, SEO básico y Google Analytics.</p>
+        </div>
+
+        <div class="paquetes">
+          <article id="esencial" class="pliego pliego--bond paquete" aria-labelledby="t-esencial" data-pegar>
+            <h3 id="t-esencial" class="paquete__nombre">Esencial</h3>
+            <p class="paquete__para">Para cafeterías pequeñas o locales nuevos</p>
+            <p class="paquete__precio"><span class="paquete__cifra">$1.290.000</span> <span class="paquete__moneda">COP + IVA</span></p>
+            <ul class="incluye">
+              <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Sitio de 1 página con secciones</li>
+              <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Menú en HTML de hasta 25 productos</li>
+              <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Botones de WhatsApp, llamada, Instagram y «Cómo llegar»</li>
+              <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Mapa de Google Maps integrado</li>
+              <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Hasta 5 imágenes de banco o IA</li>
+              <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>2 rondas de cambios</li>
+            </ul>
+            <div class="entrega entrega--esencial">
+              <p class="entrega__texto">Entrega en <strong>5 a 7 días hábiles</strong></p>
+              <div class="entrega__escala" aria-hidden="true"><span class="entrega__barra"></span></div>
+              <p class="entrega__eje" aria-hidden="true"><span>0</span><span>5</span><span>10</span><span>15</span><span>20</span><span>25</span></p>
+            </div>
+            <a class="boton boton--bloque" href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20Me%20interesa%20el%20paquete%20Esencial%20(%241.290.000%20%2B%20IVA).%20%C2%BFC%C3%B3mo%20empezamos%3F" target="_blank" rel="noopener">
+              <svg class="icono" aria-hidden="true"><use href="#i-wa"/></svg>
+              Quiero el Esencial
+            </a>
+          </article>
+
+          <article id="crecimiento" class="pliego pliego--lima paquete paquete--destacado" aria-labelledby="t-crecimiento" data-pegar>
+            <p class="estrella estrella--paquete"><span class="estrella__fondo"><span class="estrella__grande">Recomendado</span></span></p>
+            <h3 id="t-crecimiento" class="paquete__nombre">Crecimiento</h3>
+            <p class="paquete__para">Para restaurantes y cafeterías con clientela estable</p>
+            <p class="paquete__precio"><span class="paquete__cifra">$2.490.000</span> <span class="paquete__moneda">COP + IVA</span></p>
+            <ul class="incluye">
+              <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Hasta 5 páginas</li>
+              <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Menú de hasta 60 productos, editable por ti</li>
+              <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Botón «Pedir por WhatsApp» en cada producto</li>
+              <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Formulario de reservas a WhatsApp o correo</li>
+              <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Redacción de textos incluida</li>
+              <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Optimización del Perfil de Negocio de Google</li>
+              <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Capacitación de 45 min + video</li>
+            </ul>
+            <div class="entrega entrega--crecimiento">
+              <p class="entrega__texto">Entrega en <strong>10 a 15 días hábiles</strong></p>
+              <div class="entrega__escala" aria-hidden="true"><span class="entrega__barra"></span></div>
+              <p class="entrega__eje" aria-hidden="true"><span>0</span><span>5</span><span>10</span><span>15</span><span>20</span><span>25</span></p>
+            </div>
+            <a class="boton boton--bloque" href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20Me%20interesa%20el%20paquete%20Crecimiento%20(%242.490.000%20%2B%20IVA).%20%C2%BFC%C3%B3mo%20empezamos%3F" target="_blank" rel="noopener">
+              <svg class="icono" aria-hidden="true"><use href="#i-wa"/></svg>
+              Quiero el Crecimiento
+            </a>
+          </article>
+
+          <article id="premium" class="pliego pliego--bond paquete" aria-labelledby="t-premium" data-pegar>
+            <h3 id="t-premium" class="paquete__nombre">Premium</h3>
+            <p class="paquete__para">Para zonas turísticas o negocios con muchos domicilios</p>
+            <p class="paquete__precio"><span class="paquete__cifra">$4.290.000</span> <span class="paquete__moneda">COP + IVA</span></p>
+            <ul class="incluye">
+              <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Hasta 8 páginas en español e inglés</li>
+              <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Menú de hasta 120 productos con filtros y búsqueda</li>
+              <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Carrito que arma el pedido completo por WhatsApp</li>
+              <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Reservas con confirmación por correo</li>
+              <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Sección de eventos editable</li>
+              <li><svg class="icono" aria-hidden="true"><use href="#i-chulo"/></svg>Informe de resultados a los 30 días</li>
+            </ul>
+            <div class="entrega entrega--premium">
+              <p class="entrega__texto">Entrega en <strong>20 a 25 días hábiles</strong></p>
+              <div class="entrega__escala" aria-hidden="true"><span class="entrega__barra"></span></div>
+              <p class="entrega__eje" aria-hidden="true"><span>0</span><span>5</span><span>10</span><span>15</span><span>20</span><span>25</span></p>
+            </div>
+            <a class="boton boton--bloque" href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20Me%20interesa%20el%20paquete%20Premium%20(%244.290.000%20%2B%20IVA).%20%C2%BFC%C3%B3mo%20empezamos%3F" target="_blank" rel="noopener">
+              <svg class="icono" aria-hidden="true"><use href="#i-wa"/></svg>
+              Quiero el Premium
+            </a>
+          </article>
+        </div>
+
+        <div class="soporte hoja-bond" data-pegar>
+          <p><strong>¿Y después de la entrega?</strong> Hay planes mensuales de soporte y cambios desde <strong class="soporte__precio">$90.000 COP al mes</strong>.</p>
+          <a class="enlace t-learn" href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20Quiero%20saber%20c%C3%B3mo%20funciona%20el%20plan%20de%20soporte%20y%20cambios%20desde%20%2490.000%20al%20mes." target="_blank" rel="noopener">Preguntar por el soporte<span class="t-learn-chevron" aria-hidden="true"><svg viewBox="0 0 16 16"><path class="t-learn-arm t-learn-arm-top" d="M6 4L10 8"/><path class="t-learn-arm t-learn-arm-bot" d="M10 8L6 12"/></svg></span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTAFOLIO: demos -->
+    <section id="portafolio" class="seccion seccion--pared seccion--sin-arriba" aria-labelledby="t-portafolio">
+      <div class="envoltura">
+        <div class="seccion__cabeza">
+          <h2 id="t-portafolio" class="rotulo rotulo--pared">Tres demos, una por paquete</h2>
+          <p>Las armamos para que veas cómo se ve cada paquete en el celular de tus clientes. Son proyectos de demostración, no negocios reales.</p>
+        </div>
+        <!-- Cuando tengas proyectos reales, cambia estas maquetas por capturas (ideal: .webp de 640×1280 px) -->
+        <ul class="demos">
+          <li class="demo-tel">
+            <figure>
+              <div class="demo-tel__marco">
+                <img src="img/portafolio/cafe-de-la-esquina.svg" alt="Celular con el sitio de demostración Café de la Esquina: portada verde, botones de WhatsApp, Llamar, Instagram y Cómo llegar, menú con precios y mapa" width="320" height="640" loading="lazy" decoding="async">
+                <span class="sello">Demo</span>
+              </div>
+              <figcaption class="hoja-bond demo-tel__rotulo">
+                <span class="demo-tel__nombre">Café de la Esquina</span>
+                <span class="demo-tel__paquete">Paquete Esencial</span>
+                <span class="demo-tel__texto">Una sola página con menú, botones de WhatsApp, llamada, Instagram y «Cómo llegar», y mapa de Google Maps.</span>
+                <a class="enlace t-learn" href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20Vi%20la%20demo%20de%20Caf%C3%A9%20de%20la%20Esquina%20y%20quiero%20algo%20parecido%20para%20mi%20negocio." target="_blank" rel="noopener">Quiero uno así<span class="t-learn-chevron" aria-hidden="true"><svg viewBox="0 0 16 16"><path class="t-learn-arm t-learn-arm-top" d="M6 4L10 8"/><path class="t-learn-arm t-learn-arm-bot" d="M10 8L6 12"/></svg></span></a>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="demo-tel">
+            <figure>
+              <div class="demo-tel__marco">
+                <img src="img/portafolio/fogon-criollo.svg" alt="Celular con el sitio de demostración Fogón Criollo: menú por categorías, cada plato con su botón Pedir por WhatsApp y un botón para reservar mesa" width="320" height="640" loading="lazy" decoding="async">
+                <span class="sello">Demo</span>
+              </div>
+              <figcaption class="hoja-bond demo-tel__rotulo">
+                <span class="demo-tel__nombre">Fogón Criollo</span>
+                <span class="demo-tel__paquete">Paquete Crecimiento</span>
+                <span class="demo-tel__texto">Varias páginas, menú por categorías con «Pedir por WhatsApp» en cada plato y reservas.</span>
+                <a class="enlace t-learn" href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20Vi%20la%20demo%20de%20Fog%C3%B3n%20Criollo%20y%20quiero%20algo%20parecido%20para%20mi%20negocio." target="_blank" rel="noopener">Quiero uno así<span class="t-learn-chevron" aria-hidden="true"><svg viewBox="0 0 16 16"><path class="t-learn-arm t-learn-arm-top" d="M6 4L10 8"/><path class="t-learn-arm t-learn-arm-bot" d="M10 8L6 12"/></svg></span></a>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="demo-tel">
+            <figure>
+              <div class="demo-tel__marco">
+                <img src="img/portafolio/bistro-del-mar.svg" alt="Celular con el sitio de demostración Bistró del Mar: selector de idioma español e inglés, buscador y filtros del menú, y carrito con el pedido listo para enviar por WhatsApp" width="320" height="640" loading="lazy" decoding="async">
+                <span class="sello">Demo</span>
+              </div>
+              <figcaption class="hoja-bond demo-tel__rotulo">
+                <span class="demo-tel__nombre">Bistró del Mar</span>
+                <span class="demo-tel__paquete">Paquete Premium</span>
+                <span class="demo-tel__texto">Bilingüe, con menú que se filtra y se busca, y carrito que arma el pedido completo por WhatsApp.</span>
+                <a class="enlace t-learn" href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20Vi%20la%20demo%20de%20Bistr%C3%B3%20del%20Mar%20y%20quiero%20algo%20parecido%20para%20mi%20negocio." target="_blank" rel="noopener">Quiero uno así<span class="t-learn-chevron" aria-hidden="true"><svg viewBox="0 0 16 16"><path class="t-learn-arm t-learn-arm-top" d="M6 4L10 8"/><path class="t-learn-arm t-learn-arm-bot" d="M10 8L6 12"/></svg></span></a>
+              </figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROCESO -->
+    <section id="proceso" class="seccion" aria-labelledby="t-proceso">
+      <div class="envoltura">
+        <div class="pliego pliego--bond proceso" data-pegar>
+          <h2 id="t-proceso" class="rotulo">Así trabajamos</h2>
+          <ol class="pasos">
+            <li class="paso">
+              <h3 class="paso__titulo">Nos escribes por WhatsApp</h3>
+              <p>Cuéntanos qué negocio tienes, dónde queda y cómo te piden hoy tus clientes.</p>
+            </li>
+            <li class="paso">
+              <h3 class="paso__titulo">Elegimos el paquete</h3>
+              <p>Te recomendamos el que le sirve a tu negocio, con su precio cerrado antes de IVA.</p>
+            </li>
+            <li class="paso">
+              <h3 class="paso__titulo">Armamos tu sitio</h3>
+              <p>Con tu menú, tus botones de pedido y tu información. Lo revisas antes de publicarlo.</p>
+            </li>
+            <li class="paso">
+              <h3 class="paso__titulo">Publicamos tu sitio</h3>
+              <p>Publicado en hosting sin costo con SSL, con SEO básico y Google Analytics. Desde 5 días hábiles.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREGUNTAS -->
+    <section id="preguntas" class="seccion seccion--pared" aria-labelledby="t-preguntas">
+      <div class="envoltura envoltura--angosta">
+        <div class="seccion__cabeza">
+          <h2 id="t-preguntas" class="rotulo rotulo--pared">Preguntas antes de arrancar</h2>
+        </div>
+        <div class="preguntas">
+          <details class="pregunta t-acc" data-open="false">
+            <summary>¿Los precios incluyen IVA?<span class="t-acc-chevron" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 6.5L8 10.5L12 6.5"/></svg></span></summary>
+            <div class="t-acc-panel"><div class="t-acc-panel-inner"><p>No. Los tres paquetes están en pesos colombianos y antes de IVA: Esencial $1.290.000, Crecimiento $2.490.000 y Premium $4.290.000.</p></div></div>
+          </details>
+          <details class="pregunta t-acc" data-open="false">
+            <summary>¿Tengo que pagar el hosting aparte?<span class="t-acc-chevron" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 6.5L8 10.5L12 6.5"/></svg></span></summary>
+            <div class="t-acc-panel"><div class="t-acc-panel-inner"><p>No. El hosting va sin costo e incluye certificado SSL, el candado que muestra el navegador cuando un sitio es seguro.</p></div></div>
+          </details>
+          <details class="pregunta t-acc" data-open="false">
+            <summary>¿En cuánto tiempo está lista mi página?<span class="t-acc-chevron" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 6.5L8 10.5L12 6.5"/></svg></span></summary>
+            <div class="t-acc-panel"><div class="t-acc-panel-inner"><p>Desde 5 días hábiles. Esencial: de 5 a 7 días hábiles. Crecimiento: de 10 a 15. Premium: de 20 a 25.</p></div></div>
+          </details>
+          <details class="pregunta t-acc" data-open="false">
+            <summary>¿Cómo me hacen los pedidos mis clientes?<span class="t-acc-chevron" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 6.5L8 10.5L12 6.5"/></svg></span></summary>
+            <div class="t-acc-panel"><div class="t-acc-panel-inner"><p>Por WhatsApp. En Esencial tienes botones de WhatsApp, llamada, Instagram y «Cómo llegar». En Crecimiento, cada producto del menú trae su botón «Pedir por WhatsApp». En Premium, un carrito arma el pedido completo y lo manda por WhatsApp, como en la <a href="#demo">demo de arriba</a>.</p></div></div>
+          </details>
+          <details class="pregunta t-acc" data-open="false">
+            <summary>¿Puedo cambiar el menú yo mismo?<span class="t-acc-chevron" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 6.5L8 10.5L12 6.5"/></svg></span></summary>
+            <div class="t-acc-panel"><div class="t-acc-panel-inner"><p>En Crecimiento el menú es editable por ti, y te damos una capacitación de 45 minutos más un video. Si prefieres no tocar nada, hay planes de soporte y cambios desde $90.000 COP al mes.</p></div></div>
+          </details>
+          <details class="pregunta t-acc" data-open="false">
+            <summary>¿Voy a salir en Google?<span class="t-acc-chevron" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 6.5L8 10.5L12 6.5"/></svg></span></summary>
+            <div class="t-acc-panel"><div class="t-acc-panel-inner"><p>Todos los paquetes llevan SEO básico y Google Analytics para que veas cuánta gente te visita. Crecimiento además optimiza tu Perfil de Negocio de Google, que es lo que la gente ve en Google Maps. No te prometemos un puesto exacto en los resultados: nadie puede garantizarlo.</p></div></div>
+          </details>
+          <details class="pregunta t-acc" data-open="false">
+            <summary>¿Y si no tengo fotos de mis platos?<span class="t-acc-chevron" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 6.5L8 10.5L12 6.5"/></svg></span></summary>
+            <div class="t-acc-panel"><div class="t-acc-panel-inner"><p>El paquete Esencial incluye hasta 5 imágenes de banco o hechas con IA. Si tienes fotos propias, cuéntanos y vemos cómo usarlas.</p></div></div>
+          </details>
+        </div>
+        <p class="preguntas__mas">¿Te quedó otra duda? <a class="enlace enlace--pared t-learn" href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20Tengo%20una%20pregunta%20sobre%20sus%20p%C3%A1ginas%20web." target="_blank" rel="noopener">Pregúntanos por WhatsApp<span class="t-learn-chevron" aria-hidden="true"><svg viewBox="0 0 16 16"><path class="t-learn-arm t-learn-arm-top" d="M6 4L10 8"/><path class="t-learn-arm t-learn-arm-bot" d="M10 8L6 12"/></svg></span></a></p>
+      </div>
+    </section>
+
+    <!-- Reseñas: esta sección no existe a propósito. Agrega solo reseñas reales, con permiso del cliente. -->
+
+    <!-- CIERRE: aviso con tirillas -->
+    <section id="contacto" class="seccion" aria-labelledby="t-contacto">
+      <div class="envoltura">
+        <div class="pliego pliego--lima aviso" data-pegar>
+          <h2 id="t-contacto" class="rotulo">Informes y cotizaciones</h2>
+          <a class="aviso__numero" href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20Quiero%20una%20p%C3%A1gina%20web.%20Mi%20negocio%20se%20llama%3A%20" target="_blank" rel="noopener">
+            <svg class="icono" aria-hidden="true"><use href="#i-wa"/></svg>
+            <span><span class="visualmente-oculto">Escribir por WhatsApp al </span>317 353 5781</span>
+          </a>
+          <p class="aviso__texto">Arranca una tirilla: cada una abre WhatsApp con un mensaje listo. Nos cuentas de tu negocio y te recomendamos el paquete que te sirve.</p>
+          <ul class="tirillas" aria-label="Mensajes listos para enviar por WhatsApp">
+            <li class="t-avatar"><a class="tirilla" href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20Quiero%20cotizar%20una%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener"><span class="tirilla__texto">Quiero cotizar</span><span class="tirilla__num">317 353 5781</span></a></li>
+            <li class="t-avatar"><a class="tirilla" href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20Tengo%20una%20cafeter%C3%ADa%20y%20quiero%20una%20p%C3%A1gina%20web." target="_blank" rel="noopener"><span class="tirilla__texto">Tengo cafetería</span><span class="tirilla__num">317 353 5781</span></a></li>
+            <li class="t-avatar"><a class="tirilla" href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20Tengo%20un%20restaurante%20y%20quiero%20una%20p%C3%A1gina%20web." target="_blank" rel="noopener"><span class="tirilla__texto">Tengo restaurante</span><span class="tirilla__num">317 353 5781</span></a></li>
+            <li class="t-avatar"><a class="tirilla" href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20No%20s%C3%A9%20qu%C3%A9%20paquete%20me%20sirve.%20%C2%BFMe%20ayudan%20a%20elegir%3F" target="_blank" rel="noopener"><span class="tirilla__texto">¿Qué paquete?</span><span class="tirilla__num">317 353 5781</span></a></li>
+            <li class="t-avatar"><a class="tirilla" href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20Quiero%20saber%20c%C3%B3mo%20funciona%20el%20plan%20de%20soporte%20y%20cambios%20desde%20%2490.000%20al%20mes." target="_blank" rel="noopener"><span class="tirilla__texto">Soporte mensual</span><span class="tirilla__num">317 353 5781</span></a></li>
+            <li class="t-avatar"><a class="tirilla" href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20Tengo%20una%20pregunta%20sobre%20sus%20p%C3%A1ginas%20web." target="_blank" rel="noopener"><span class="tirilla__texto">Una pregunta</span><span class="tirilla__num">317 353 5781</span></a></li>
           </ul>
         </div>
-        <img class="hero__img" src="img/portafolio/restaurante.svg" alt="Maqueta de un sitio web de restaurante con menú y botones de pedido por WhatsApp" width="600" height="400" fetchpriority="high">
-      </div>
-    </section>
-
-    <!-- SERVICIOS -->
-    <section id="servicios" class="section">
-      <div class="wrap">
-        <h2>Servicios</h2>
-        <p class="section__intro">Tres paquetes según el momento de tu negocio. Precios en pesos colombianos, antes de IVA.</p>
-
-        <div class="plans">
-          <article class="plan">
-            <h3>Esencial</h3>
-            <p class="plan__for">Para cafeterías pequeñas o locales nuevos</p>
-            <p class="plan__price">$1.290.000 <small>COP</small></p>
-            <ul>
-              <li>Sitio de 1 página con secciones</li>
-              <li>Menú en HTML de hasta 25 productos</li>
-              <li>Botones de WhatsApp, llamada, Instagram y “Cómo llegar”</li>
-              <li>Mapa de Google Maps integrado</li>
-              <li>Hasta 5 imágenes de banco o IA</li>
-              <li>2 rondas de cambios</li>
-              <li>Entrega en 5 a 7 días hábiles</li>
-            </ul>
-            <a class="btn btn--ghost btn--block" href="https://wa.me/573173535781?text=Hola%2C%20me%20interesa%20el%20paquete%20Esencial" target="_blank" rel="noopener">Quiero el Esencial</a>
-          </article>
-
-          <article class="plan plan--featured">
-            <p class="badge">Recomendado</p>
-            <h3>Crecimiento</h3>
-            <p class="plan__for">Para restaurantes y cafeterías con clientela estable</p>
-            <p class="plan__price">$2.490.000 <small>COP</small></p>
-            <ul>
-              <li>Hasta 5 páginas</li>
-              <li>Menú de hasta 60 productos, editable por ti</li>
-              <li>Botón “Pedir por WhatsApp” en cada producto</li>
-              <li>Formulario de reservas a WhatsApp o correo</li>
-              <li>Redacción de textos incluida</li>
-              <li>Optimización del Perfil de Negocio de Google</li>
-              <li>Capacitación de 45 min + video</li>
-              <li>Entrega en 10 a 15 días hábiles</li>
-            </ul>
-            <a class="btn btn--wa btn--block" href="https://wa.me/573173535781?text=Hola%2C%20me%20interesa%20el%20paquete%20Crecimiento" target="_blank" rel="noopener">Quiero el Crecimiento</a>
-          </article>
-
-          <article class="plan">
-            <h3>Premium</h3>
-            <p class="plan__for">Para zonas turísticas o negocios con muchos domicilios</p>
-            <p class="plan__price">$4.290.000 <small>COP</small></p>
-            <ul>
-              <li>Hasta 8 páginas en español e inglés</li>
-              <li>Menú de hasta 120 productos con filtros y búsqueda</li>
-              <li>Carrito que arma el pedido completo por WhatsApp</li>
-              <li>Reservas con confirmación por correo</li>
-              <li>Sección de eventos editable</li>
-              <li>Informe de resultados a los 30 días</li>
-              <li>Entrega en 20 a 25 días hábiles</li>
-            </ul>
-            <a class="btn btn--ghost btn--block" href="https://wa.me/573173535781?text=Hola%2C%20me%20interesa%20el%20paquete%20Premium" target="_blank" rel="noopener">Quiero el Premium</a>
-          </article>
-        </div>
-
-        <p class="note">¿Y después de la entrega? Planes mensuales de soporte y cambios desde $90.000 COP al mes.</p>
-      </div>
-    </section>
-
-    <!-- PORTAFOLIO -->
-    <section id="portafolio" class="section section--alt">
-      <div class="wrap">
-        <h2>Portafolio</h2>
-        <p class="section__intro">Así se ve cada paquete. Proyectos de demostración.</p>
-        <!-- Reemplaza estas maquetas por capturas de tus proyectos reales (ideal: .webp de ~1200×800 px) -->
-        <div class="grid">
-          <figure class="card">
-            <img src="img/portafolio/cafeteria.svg" alt="Maqueta del sitio de demostración Café de la Esquina, una página con menú destacado" width="600" height="400" loading="lazy" decoding="async">
-            <figcaption><strong>Café de la Esquina</strong><span>Demo · Paquete Esencial</span></figcaption>
-          </figure>
-          <figure class="card">
-            <img src="img/portafolio/restaurante.svg" alt="Maqueta del sitio de demostración Fogón Criollo, con menú por categorías y pedidos por WhatsApp" width="600" height="400" loading="lazy" decoding="async">
-            <figcaption><strong>Fogón Criollo</strong><span>Demo · Paquete Crecimiento</span></figcaption>
-          </figure>
-          <figure class="card">
-            <img src="img/portafolio/bistro.svg" alt="Maqueta del sitio de demostración Bistró del Mar, bilingüe y con carrito de pedidos" width="600" height="400" loading="lazy" decoding="async">
-            <figcaption><strong>Bistró del Mar</strong><span>Demo · Paquete Premium</span></figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- TESTIMONIOS (vacía a propósito: agrega solo reseñas reales) -->
-    <section id="testimonios" class="section">
-      <div class="wrap">
-        <h2>Testimonios</h2>
-        <p class="section__intro">Muy pronto compartiremos aquí las opiniones de nuestros clientes.</p>
-        <div class="grid testimonials">
-          <!--
-          Copia este bloque por cada reseña real (con permiso del cliente):
-
-          <blockquote class="quote">
-            <p>“Texto de la reseña tal como lo escribió el cliente.”</p>
-            <footer>Nombre del cliente · <cite>Nombre del negocio, Ciudad</cite></footer>
-          </blockquote>
-          -->
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACTO -->
-    <section id="contacto" class="section section--dark">
-      <div class="wrap contact">
-        <h2>Contacto</h2>
-        <p>Cuéntanos de tu negocio y te recomendamos el paquete ideal. Respondemos por WhatsApp.</p>
-        <a class="btn btn--wa btn--lg" href="https://wa.me/573173535781?text=Hola%20Vitrina%20Studio%2C%20quiero%20cotizar%20una%20p%C3%A1gina%20web" target="_blank" rel="noopener">
-          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>
-          WhatsApp 317 353 5781
-        </a>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="wrap">
-      <p>© 2026 Vitrina Studio · Diseño web para cafeterías y restaurantes · Colombia</p>
+  <footer class="pie">
+    <div class="envoltura pie__fila">
+      <p class="pie__marca">Vitrina <span class="marca__studio">Studio</span></p>
+      <p>Páginas web para cafeterías y restaurantes · Colombia<br>WhatsApp <a href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20Vi%20su%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n%20sobre%20sus%20p%C3%A1ginas%20web%20para%20mi%20negocio." target="_blank" rel="noopener">+57 317 353 5781</a></p>
+      <p class="pie__letra">Precios en pesos colombianos, antes de IVA. Café de la Esquina, Fogón Criollo y Bistró del Mar son proyectos de demostración. © 2026 Vitrina Studio.</p>
     </div>
   </footer>
 
-  <!-- Botón flotante de WhatsApp -->
-  <a class="wa-float" href="https://wa.me/573173535781" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
-    <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>
+  <a class="wa-flotante" href="https://wa.me/573173535781?text=Hola%2C%20Vitrina%20Studio.%20Quiero%20informaci%C3%B3n%20sobre%20una%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg class="icono" aria-hidden="true"><use href="#i-wa"/></svg>
   </a>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>

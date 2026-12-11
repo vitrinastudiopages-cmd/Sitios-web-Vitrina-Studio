@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 640" width="320" height="640" font-family="Helvetica, Arial, sans-serif">
+  <title>Demo: Bistró del Mar (Paquete Premium)</title>
+  <defs><clipPath id="s"><rect x="14" y="14" width="292" height="612" rx="30"/></clipPath></defs>
+  <rect x="3" y="3" width="314" height="634" rx="42" fill="#16130f"/>
+  <g clip-path="url(#s)">
+    <rect x="14" y="14" width="292" height="612" fill="#f1e6d2"/>
+    <rect x="14" y="14" width="292" height="132" fill="#13324b"/>
+    <text x="34" y="48" font-size="11" fill="#fff" fill-opacity=".8">10:30</text>
+    <rect x="128" y="24" width="64" height="16" rx="8" fill="#16130f"/>
+    <text x="34" y="92" font-family="Georgia, serif" font-style="italic" font-size="26" fill="#f1e6d2">Bistró del Mar</text>
+    <text x="34" y="114" font-size="11.5" fill="#f1e6d2" fill-opacity=".85">Cocina de mar · Cartagena</text>
+    <rect x="226" y="58" width="62" height="24" rx="12" fill="none" stroke="#f1e6d2" stroke-opacity=".6"/>
+    <rect x="228" y="60" width="30" height="20" rx="10" fill="#f1e6d2"/>
+    <text x="243" y="74" font-size="10" font-weight="700" fill="#13324b" text-anchor="middle">ES</text>
+    <text x="272" y="74" font-size="10" font-weight="700" fill="#f1e6d2" text-anchor="middle">EN</text>
+    <!-- buscador y filtros -->
+    <rect x="28" y="160" width="264" height="34" rx="17" fill="#fff"/>
+    <circle cx="48" cy="177" r="6" fill="none" stroke="#13324b" stroke-width="2"/><path d="M52.5 181.5l5 5" stroke="#13324b" stroke-width="2" stroke-linecap="round"/>
+    <text x="64" y="181" font-size="11.5" fill="#7d7466">Buscar en el menú…</text>
+    <g font-size="10.5" font-weight="700">
+      <rect x="28" y="204" width="76" height="24" rx="12" fill="#2c8c8c"/><text x="66" y="220" fill="#fff" text-anchor="middle">Mariscos</text>
+      <rect x="110" y="204" width="74" height="24" rx="12" fill="#fff"/><text x="147" y="220" fill="#13324b" text-anchor="middle">Pescados</text>
+      <rect x="190" y="204" width="80" height="24" rx="12" fill="#fff"/><text x="230" y="220" fill="#13324b" text-anchor="middle">Sin gluten</text>
+    </g>
+    <!-- platos -->
+    <g font-size="12.5" fill="#13324b">
+      <rect x="28" y="242" width="264" height="70" rx="12" fill="#fff"/>
+      <circle cx="64" cy="277" r="24" fill="#2c8c8c"/><circle cx="64" cy="277" r="15" fill="#e8664a"/><circle cx="58" cy="271" r="4" fill="#f1e6d2"/>
+      <text x="100" y="272" font-weight="700">Ceviche de camarón</text><text x="100" y="291" font-size="11.5" fill="#e8664a" font-weight="700">$34.000</text>
+      <circle cx="266" cy="277" r="14" fill="#13324b"/><path d="M266 270v14M259 277h14" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+      <rect x="28" y="320" width="264" height="70" rx="12" fill="#fff"/>
+      <circle cx="64" cy="355" r="24" fill="#e7b98a"/><circle cx="64" cy="355" r="15" fill="#c9532f"/><circle cx="70" cy="350" r="4" fill="#f1e6d2"/>
+      <text x="100" y="350" font-weight="700">Cazuela de mariscos</text><text x="100" y="369" font-size="11.5" fill="#e8664a" font-weight="700">$48.000</text>
+      <rect x="252" y="341" width="28" height="28" rx="14" fill="#e8664a"/><text x="266" y="360" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+      <rect x="28" y="398" width="264" height="70" rx="12" fill="#fff"/>
+      <circle cx="64" cy="433" r="24" fill="#f1e6d2"/><path d="M44 433c8-12 32-12 40 0-8 12-32 12-40 0z" fill="#2c8c8c"/><circle cx="74" cy="431" r="2.6" fill="#13324b"/>
+      <text x="100" y="428" font-weight="700">Arroz con coco y pargo</text><text x="100" y="447" font-size="11.5" fill="#e8664a" font-weight="700">$52.000</text>
+      <circle cx="266" cy="433" r="14" fill="#13324b"/><path d="M266 426v14M259 433h14" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+    <!-- eventos -->
+    <rect x="28" y="480" width="264" height="56" rx="12" fill="#13324b" fill-opacity=".08"/>
+    <text x="44" y="503" font-size="10" font-weight="700" fill="#2c8c8c">EVENTOS</text>
+    <text x="44" y="522" font-size="12" font-weight="700" fill="#13324b">Noche de jazz · viernes</text>
+    <!-- carrito -->
+    <rect x="14" y="552" width="292" height="74" fill="#fff"/>
+    <rect x="28" y="564" width="264" height="44" rx="22" fill="#e8664a"/>
+    <circle cx="52" cy="586" r="11" fill="#fff"/>
+    <text x="52" y="590" font-size="11" font-weight="700" fill="#c4452b" text-anchor="middle">3</text>
+    <text x="70" y="591" font-size="11.5" font-weight="700" fill="#fff">$130.000</text>
+    <text x="276" y="591" font-size="11.5" font-weight="700" fill="#fff" text-anchor="end">Pedir por WhatsApp</text>
+  </g>
+</svg>
